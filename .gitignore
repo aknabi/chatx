@@ -1,0 +1,14 @@
+/chatx
+/chatx.exe
+/dist/
+*.test
+coverage.out
+.DS_Store
+Thumbs.db
+
+# Never commit personal exports or generated output.
+chatgpt-export*.zip
+conversations*.json
+exports/
+bootstrap-package/
+BOOTSTRAP-SOURCES.md

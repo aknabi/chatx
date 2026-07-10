@@ -1,0 +1,10 @@
+{
+  "editor.formatOnSave": true,
+  "go.formatTool": "gofmt",
+  "go.testFlags": [
+    "-v"
+  ],
+  "files.exclude": {
+    "dist": true
+  }
+}

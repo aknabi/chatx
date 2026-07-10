@@ -1,0 +1,10 @@
+{
+  "name": "Workshop Project Sources",
+  "project": "Workshop",
+  "exclude": [
+    "Off-topic"
+  ],
+  "files": [],
+  "include_system": false,
+  "mode": "prompt"
+}

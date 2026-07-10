@@ -1,0 +1,10 @@
+{
+  "name": "Focused Bootstrap Sources",
+  "conversations": [
+    "Project Structure",
+    "Storage Design",
+    "Release Planning"
+  ],
+  "include_system": false,
+  "mode": "bundle"
+}
