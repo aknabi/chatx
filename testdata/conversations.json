@@ -1,0 +1,93 @@
+[
+  {
+    "title": "Garden Shed Planning",
+    "conversation_id": "conversation-garden-shed",
+    "create_time": 1760000000,
+    "update_time": 1760000600,
+    "current_node": "a2",
+    "project": {"id": "project-home-lab", "name": "Home Lab"},
+    "mapping": {
+      "s1": {
+        "parent": null,
+        "message": {
+          "author": {"role": "system"},
+          "create_time": 1759999900,
+          "content": {"parts": ["System context"]}
+        }
+      },
+      "u1": {
+        "parent": "s1",
+        "message": {
+          "author": {"role": "user"},
+          "create_time": 1760000000,
+          "content": {"parts": ["I need a compact storage shed for garden tools."]}
+        }
+      },
+      "a1-old": {
+        "parent": "u1",
+        "message": {
+          "author": {"role": "assistant"},
+          "create_time": 1760000050,
+          "content": {"parts": ["This is an inactive draft branch."]}
+        }
+      },
+      "a2": {
+        "parent": "u1",
+        "message": {
+          "author": {"role": "assistant"},
+          "create_time": 1760000060,
+          "content": {"parts": ["Use pressure-treated framing and keep the base clear of standing water."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "Garden Tool Storage",
+    "conversation_id": "conversation-garden-tools",
+    "create_time": 1760100000,
+    "update_time": 1760100300,
+    "mapping": {
+      "u1": {
+        "parent": null,
+        "message": {
+          "author": {"role": "user"},
+          "create_time": 1760100000,
+          "content": {"parts": ["How should I organize long-handled tools?"]}
+        }
+      },
+      "a1": {
+        "parent": "u1",
+        "message": {
+          "author": {"role": "assistant"},
+          "create_time": 1760100060,
+          "content": {"parts": ["A slotted wall rack keeps rakes and shovels upright."]}
+        }
+      }
+    }
+  },
+  {
+    "title": "Weekend Meal Prep",
+    "conversation_id": "conversation-meal-prep",
+    "create_time": 1760200000,
+    "update_time": 1760200400,
+    "project": {"name": "Personal Planning"},
+    "mapping": {
+      "u1": {
+        "parent": null,
+        "message": {
+          "author": {"role": "user"},
+          "create_time": 1760200000,
+          "content": {"parts": ["Plan meals using lentils, spinach, and brown rice."]}
+        }
+      },
+      "a1": {
+        "parent": "u1",
+        "message": {
+          "author": {"role": "assistant"},
+          "create_time": 1760200060,
+          "content": {"parts": ["Cook the grains and lentils in batches, then vary the sauces."]}
+        }
+      }
+    }
+  }
+]

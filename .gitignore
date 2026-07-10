@@ -8,7 +8,7 @@ Thumbs.db
 
 # Never commit personal exports or generated output.
 chatgpt-export*.zip
-conversations*.json
+/conversations*.json
 exports/
 bootstrap-package/
 BOOTSTRAP-SOURCES.md
