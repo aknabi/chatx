@@ -48,6 +48,22 @@ Release targets:
 - Linux AMD64 and ARM64;
 - Windows AMD64 and ARM64.
 
+## Running on macOS
+
+Because chatx is currently distributed as an unsigned binary, macOS Gatekeeper may prevent it from running the first time it is downloaded.
+
+If that happens, remove the quarantine attribute:
+
+```bash
+
+xattr -d com.apple.quarantine chatx
+
+```
+
+You only need to do this once for that downloaded binary.
+
+Homebrew tap and/or signed and notarized releases may be added in a future release.
+
 ### Build from source
 
 Requires Go 1.23 or newer.
